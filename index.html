@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preetham Reddy Garlapati | AI/ML and full-stack developer</title>
+<meta name="description" content="Computer Science student at UMBC, graduating May 2027. AI/ML, robotics and full-stack projects.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f7fa;--ink:#152033;--soft:#526079;--line:#cfd7e3;--box:#2448d8;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#101a2c;--ink:#e8eef8;--soft:#a5b2c8;--line:#2c3a55;--box:#8fa8ff;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.08rem/1.6 'Source Sans 3',system-ui,sans-serif}
+main,nav,footer{max-width:58rem;margin:auto;padding:0 1.25rem}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.15;margin:0}
+a{color:var(--box);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--box);outline-offset:3px}
+nav{display:flex;gap:1.25rem;flex-wrap:wrap;justify-content:flex-end;padding-top:1.25rem}
+.hero{padding:4.5rem 0 3rem}
+.detect{position:relative;display:inline-block;border:2px solid var(--box);padding:1rem 1.25rem}
+.detect span{position:absolute;left:-2px;bottom:100%;background:var(--box);color:var(--bg);padding:0 .6rem;font-size:.95rem}
+h1{font-size:clamp(2.2rem,7vw,4.2rem)}
+.hero p{max-width:38rem;font-size:1.25rem}
+.links{display:flex;gap:1.25rem;flex-wrap:wrap}
+section{border-top:1px solid var(--line);padding:2.5rem 0}
+h2{font-size:1.7rem;margin-bottom:1.5rem}
+article{display:grid;grid-template-columns:15rem 1fr;gap:.5rem 2rem;margin-bottom:2rem}
+article p{margin:0 0 .5rem}
+small{display:block;color:var(--soft);font-size:.95rem;margin-top:.35rem}
+dl{display:grid;grid-template-columns:15rem 1fr;gap:.75rem 2rem;margin:0}
+dt{font-weight:600}dd{margin:0}
+footer{padding-top:2rem;padding-bottom:3rem;border-top:1px solid var(--line)}
+@media(max-width:40rem){article,dl{grid-template-columns:1fr}dd{margin-bottom:.75rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+:root{--bg:#f3f5fc;--card:#fff;--ink:#141a33;--soft:#545f80;--line:#d9deef;--box:#4338ca;--hi:#0f766e;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0c1126;--card:#151c3a;--ink:#eceffc;--soft:#a9b3d6;--line:#2a345e;--box:#9d94ff;--hi:#4fe0c4;color-scheme:dark}}
+body{overflow-x:hidden}
+main,footer{max-width:66rem}
+nav{position:sticky;top:0;z-index:5;max-width:none;justify-content:center;padding:.8rem;background:var(--bg);border-bottom:1px solid var(--line)}
+nav a{color:var(--ink);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--box)}
+.hero{position:relative;min-height:32rem;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:4rem 0}
+#cv{position:absolute;inset:0;left:calc(50% - 50vw);width:100vw;height:100%;z-index:-1;opacity:.45}
+.detect{border-width:0;padding:1rem 1.4rem;background:linear-gradient(var(--hi),var(--hi)) 0 0/28px 3px,linear-gradient(var(--hi),var(--hi)) 0 0/3px 28px,linear-gradient(var(--hi),var(--hi)) 100% 0/28px 3px,linear-gradient(var(--hi),var(--hi)) 100% 0/3px 28px,linear-gradient(var(--hi),var(--hi)) 0 100%/28px 3px,linear-gradient(var(--hi),var(--hi)) 0 100%/3px 28px,linear-gradient(var(--hi),var(--hi)) 100% 100%/28px 3px,linear-gradient(var(--hi),var(--hi)) 100% 100%/3px 28px;background-repeat:no-repeat}
+.detect span{left:0;background:var(--hi)}
+h1{font-size:clamp(2.6rem,8vw,5.4rem);max-width:12ch}
+.links a,.btn{border:2px solid var(--box);border-radius:6px;padding:.55rem 1.2rem;text-decoration:none;font-weight:600}
+.links a:first-child,.btn{background:var(--box);color:var(--bg)}
+h2{font-size:2.1rem}
+#projects .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,27rem),1fr));gap:1.25rem}
+#projects article{display:block;margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.5rem;transition:border-color .2s,transform .2s}
+#projects article:hover{border-color:var(--box);transform:translateY(-4px)}
+#projects h3{font-size:1.35rem}
+#projects small{color:var(--hi);margin-bottom:1rem}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.25rem}
+.filters button{font:inherit;cursor:pointer;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:.3rem 1rem}
+.filters button[aria-pressed=true]{background:var(--box);color:var(--bg)}
+[hidden]{display:none!important}
+#experience article{border-left:3px solid var(--box);padding-left:1.25rem}
+#resume img{display:block;width:100%;max-width:48rem;margin:1.25rem auto 0;border:1px solid var(--line);border-radius:8px}
+@media(prefers-reduced-motion:reduce){#projects article{transition:none}}
+</style>
+</head>
+<body>
+<nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav>
+<main>
+<div class="hero">
+  <canvas id="cv" aria-hidden="true"></canvas>
+  <div class="detect"><span>software developer</span><h1>Preetham Reddy Garlapati</h1></div>
+  <p>I build AI/ML, robotics and full-stack applications. I’m a Computer Science student at UMBC, graduating May 2027.</p>
+  <div class="links">
+    <a href="https://github.com/Preetham1805">GitHub</a>
+    <a href="https://www.linkedin.com/in/preetham-reddy-garlapati-b91583295">LinkedIn</a>
+    <a href="mailto:preethamreddy.garlapati@gmail.com">Email me</a>
+    <a href="resume.pdf" download="Preetham_Garlapati_Resume.pdf">Download resume</a>
+  </div>
+</div>
+
+<section id="projects">
+<h2>Projects</h2><div class="filters"><button data-f="" aria-pressed="true">All</button><button data-f="ai" aria-pressed="false">AI</button><button data-f="web" aria-pressed="false">Web apps</button><button data-f="data" aria-pressed="false">Data</button></div><div class="grid">
+<article data-t="web ai"><div><h3>VeriPulse</h3><small>React, FastAPI, Convex, SQLite, Groq API, Leaflet</small></div>
+<div><p>A crowdsourced incident intelligence platform with real-time reporting, evidence uploads, incident clustering, community verification and explainable trust scores.</p><p>It checks image metadata, detects duplicates, runs AI-assisted visual consistency checks and maps incidents with OpenStreetMap.</p></div></article>
+<article data-t="web data"><div><h3>Basic Needs Impact Dashboard</h3><small>In progress. Full-stack, database design, GitHub, Jira</small></div>
+<div><p>A web dashboard for service data from multiple offices, built in a three-person Scrum team.</p><p>We’ve defined requirements, data models and the core components. I designed role-based access and reporting workflows, working through Jira sprints, pull requests, peer review and testing.</p></div></article>
+<article data-t="data"><div><h3>Wonderland Election Management System</h3><small>MySQL, SQL, Python, Jupyter</small></div>
+<div><p>A normalized election database covering voters, staff, voting centers, registrations, polls and ballots.</p><p>Python workflows run 15 operations and reports, including ballot validation, geographic queries and ACID-compliant ballot transactions.</p></div></article>
+<article data-t="web data"><div><h3>UMBC Food Radar</h3><small>Python, Supabase, Discord API, PWA</small></div>
+<div><p>A mobile-friendly app that gathers free food, campus events and key dates into one dashboard.</p><p>Data refreshes every 30 minutes, with filters, favorites, sharing, Discord notifications and offline support.</p></div></article>
+</div></section>
+
+<section id="experience">
+<h2>Experience</h2>
+<article><div><h3>AI/ML Intern</h3><small>Jio Robotics<br>Aug 2026 to present</small></div>
+<div><p>I develop and evaluate computer vision, object detection and robotic perception solutions with Python, PyTorch, TensorFlow, OpenCV and ROS.</p><p>I build and test pipelines for dataset preprocessing, simulation, model validation and LLM-based automation.</p></div></article>
+<article><div><h3>Desk Assistant</h3><small>UMBC Residential Life<br>May 2025 to present</small></div>
+<div><p>I manage student records, room assignments, check-ins, card access and front-desk requests using StarRez and Onity.</p></div></article>
+<article><div><h3>Education</h3><small>Expected May 2027</small></div>
+<div><p>B.S. in Computer Science, University of Maryland, Baltimore County. GPA 3.61/4.00.</p><p>Merit Scholar, Dean’s List, President’s List.</p><p>Coursework: algorithms, software engineering, database systems, computer security, operating systems, data structures and computer architecture.</p></div></article>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<dl>
+<dt>Languages</dt><dd>Python, C++, Java, C, SQL, JavaScript, HTML/CSS</dd>
+<dt>AI/ML and robotics</dt><dd>PyTorch, TensorFlow, OpenCV, ROS</dd>
+<dt>Frameworks and libraries</dt><dd>React, FastAPI, Flask, NumPy, Pandas</dd>
+<dt>Databases</dt><dd>PostgreSQL, MySQL, MongoDB, Supabase, SQLite, pgvector</dd>
+<dt>Tools</dt><dd>Git, GitHub, Docker, Linux, REST APIs, Jira, Postman</dd>
+</dl>
+</section>
+<section id="resume">
+<h2>Resume</h2>
+<a class="btn" href="resume.pdf" download="Preetham_Garlapati_Resume.pdf">Download PDF</a>
+<a href="resume.pdf" target="_blank" rel="noopener" style="margin-left:1rem">Open in new tab</a>
+<img src="resume.png" alt="Preview of Preetham Reddy Garlapati’s resume" loading="lazy">
+</section>
+</main>
+<footer id="contact">
+<h2>Contact</h2>
+<p>Hiring for a software or AI/ML role? Email me at <a href="mailto:preethamreddy.garlapati@gmail.com">preethamreddy.garlapati@gmail.com</a>.</p>
+</footer>
+<script>
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.querySelectorAll('[data-t]').forEach(a=>a.hidden=!!b.dataset.f&&!a.dataset.t.includes(b.dataset.f));
+});
+const c=document.getElementById('cv'),g=c.getContext('2d');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const pts=Array.from({length:42},()=>({x:Math.random(),y:Math.random(),u:(Math.random()-.5)*.0006,v:(Math.random()-.5)*.0006}));
+let mx=-999,my=-999;
+addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top});
+function draw(){
+  const w=c.width=c.clientWidth,h=c.height=c.clientHeight;
+  const col=getComputedStyle(document.documentElement).getPropertyValue('--box');
+  g.strokeStyle=g.fillStyle=col;
+  pts.forEach((p,i)=>{
+    p.x=(p.x+p.u+1)%1;p.y=(p.y+p.v+1)%1;
+    const x=p.x*w,y=p.y*h;
+    g.fillRect(x-2,y-2,4,4);
+    pts.slice(i+1).forEach(q=>{const d=Math.hypot(x-q.x*w,y-q.y*h);
+      if(d<130){g.globalAlpha=1-d/130;g.beginPath();g.moveTo(x,y);g.lineTo(q.x*w,q.y*h);g.stroke();g.globalAlpha=1}});
+    if(Math.hypot(x-mx,y-my)<110)g.strokeRect(x-16,y-16,32,32);
+  });
+  if(!still)requestAnimationFrame(draw);
+}
+draw();
+</script>
+</body>
+</html>
